@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="#9%241IB%2#L@%%L (Placeholder 06)">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eff6ff"/>
+      <stop offset="0.55" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f0fdf4"/>
+    </linearGradient>
+    <linearGradient id="acc6" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0284c7"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <pattern id="lines6" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 40 40 0" stroke="#cbd5e1" stroke-opacity="0.45" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg6)"/>
+  <rect width="1200" height="900" fill="url(#lines6)" opacity="0.55"/>
+
+  <!-- Small house -->
+  <path d="M210 560L600 330l390 230v40H210z" fill="#0f172a" opacity="0.9"/>
+  <rect x="260" y="600" width="680" height="200" rx="26" fill="#0b1220" opacity="0.92"/>
+  <rect x="520" y="655" width="160" height="145" rx="18" fill="#111827" opacity="0.95"/>
+  <rect x="560" y="700" width="80" height="100" rx="14" fill="#0f172a" opacity="0.92"/>
+
+  <!-- Small solar array -->
+  <g transform="translate(360 500) skewX(-18)">
+    <rect x="0" y="0" width="520" height="210" rx="26" fill="#062231"/>
+    <rect x="14" y="14" width="492" height="182" rx="20" fill="#083047" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="3"/>
+    <g stroke="#93c5fd" stroke-opacity="0.35" stroke-width="2">
+      <path d="M14 58h492"/><path d="M14 102h492"/><path d="M14 146h492"/><path d="M14 190h492"/>
+      <path d="M104 14v182"/><path d="M194 14v182"/><path d="M284 14v182"/><path d="M374 14v182"/><path d="M464 14v182"/>
+    </g>
+  </g>
+
+  <rect x="120" y="780" width="960" height="14" rx="7" fill="url(#acc6)"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" fill="#0f172a">
+    <text x="70" y="110" font-size="30" font-weight="700">Project Image Placeholder 06</text>
+    <text x="70" y="150" font-size="18" opacity="0.72">@+!20*3+#1@*I2@#4H!I (1'-"H22#1'2)</text>
+  </g>
+</svg>
+
