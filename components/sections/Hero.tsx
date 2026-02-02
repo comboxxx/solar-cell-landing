@@ -102,7 +102,7 @@ export function Hero() {
               <div className="mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-white/10 dark:bg-slate-950/30">
                 {/* รูปตัวอย่าง: ผู้ใช้สามารถเปลี่ยนเป็นรูปทีมงาน/หน้างานจริงได้ในภายหลัง */}
                 <Image
-                  src="/hero/solar-hero.svg"
+                  src="/hero/solar-cell-hero.jpg"
                   alt="ภาพประกอบงานติดตั้งโซลาร์เซลล์ (ตัวอย่าง)"
                   width={900}
                   height={720}

@@ -7,37 +7,37 @@ const projects = [
     title: "โซลาร์รูฟท็อปบ้านพักอาศัย 5 kW (ตัวอย่าง)",
     location: "นนทบุรี",
     tags: ["ออนกริด", "หลังคากระเบื้อง", "ออกแบบตามเงาบัง"],
-    imageSrc: "/projects/placeholder-01.svg",
+    imageSrc: "/projects/placeholder-01.jpg",
   },
   {
     title: "ระบบโรงงาน 50 kW (ตัวอย่าง)",
     location: "สมุทรปราการ",
     tags: ["ออนกริด", "เดินงานไม่กระทบการผลิต", "ตู้ไฟมาตรฐาน"],
-    imageSrc: "/projects/placeholder-02.svg",
+    imageSrc: "/projects/placeholder-02.jpg",
   },
   {
     title: "ระบบไฮบริด + แบตเตอรี่ 10 kW (ตัวอย่าง)",
     location: "ชลบุรี",
     tags: ["ไฮบริด", "สำรองไฟบางส่วน", "เหมาะกับโหลดสำคัญ"],
-    imageSrc: "/projects/placeholder-03.svg",
+    imageSrc: "/projects/placeholder-03.jpg",
   },
   {
     title: "โซลาร์อาคารสำนักงาน 15 kW (ตัวอย่าง)",
     location: "กรุงเทพฯ",
     tags: ["ออนกริด", "พื้นที่จำกัด", "เดินสายเป็นระเบียบ"],
-    imageSrc: "/projects/placeholder-04.svg",
+    imageSrc: "/projects/placeholder-04.jpg",
   },
   {
     title: "ระบบโรงงาน 100 kW (ตัวอย่าง)",
     location: "อยุธยา",
     tags: ["ออนกริด", "แบ่งโซนอินเวอร์เตอร์", "แผนตรวจรับชัดเจน"],
-    imageSrc: "/projects/placeholder-05.svg",
+    imageSrc: "/projects/placeholder-05.jpg",
   },
   {
     title: "โซลาร์บ้านพักอาศัย 3 kW (ตัวอย่าง)",
     location: "ปทุมธานี",
     tags: ["ออนกริด", "งบเริ่มต้น", "เหมาะกับใช้ไฟกลางวัน"],
-    imageSrc: "/projects/placeholder-06.svg",
+    imageSrc: "/projects/placeholder-06.jpg",
   },
 ];
 
@@ -60,13 +60,15 @@ export function Projects() {
             >
               <div className="relative">
                 {/* รูปตัวอย่าง: ผู้ใช้สามารถเปลี่ยนเป็นรูปผลงานจริงได้ใน `public/projects/` */}
-                <Image
-                  src={p.imageSrc}
-                  alt={`รูปผลงาน: ${p.title}`}
-                  width={1200}
-                  height={900}
-                  className="h-auto w-full"
-                />
+                <div className="relative aspect-[4/3] w-full">
+                  <Image
+                    src={p.imageSrc}
+                    alt={`รูปผลงาน: ${p.title}`}
+                    fill
+                    sizes="(min-width: 1024px) 33vw, 100vw"
+                    className="object-cover"
+                  />
+                </div>
                 <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/45 to-transparent" />
                 <div className="absolute bottom-3 left-4 right-4">
                   <div className="text-sm font-semibold text-white">{p.location}</div>
